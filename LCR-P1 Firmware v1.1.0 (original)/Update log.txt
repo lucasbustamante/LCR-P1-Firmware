@@ -1,0 +1,37 @@
+V1.1.0_260324
+--1. Fixed the issue of incorrect transistor pin identification.
+
+V1.0.9_250415
+--1. Fixed 10M measurement failure bug
+
+V1.0.8_250228
+--1. Fixed the bug of misdetecting diodes with resistance less than 100 ohms
+--2. Fixed the bug of mismatched pin numbers of some transistors
+
+V1.0.7_250107
+--1. Fixed some issues with dual diodes and diodes that could not be tested
+--2. Fixed some issues with the disordered pin numbers of transistors
+--3. Fixed the issue with the diode measurement direction
+
+V1.0.6_241021
+--1. Modify the problem of inaccurate test accuracy of 20K to 50K resistor
+
+V1.0.5_240902
+--1. Modify the display disorder of double diodes
+--2. Modify the display disorder of small resistance
+
+V1.0.4_240820
+--1. Increase the measurable range of single thyristor
+
+V1.0.3_240802
+--1. Improve small resistance test abnormality
+
+V1.0.2_240726
+--1. Improve some abnormalities in thyristor testing
+--2. Improve some abnormalities in transistor measurement
+--3. Modify the time difference between measurement and display devices
+
+V1.0.1_240717
+--1. Modify some units
+--2. Improve some abnormalities in small inductance measurement
+--3. Add the version number displayed at startup
